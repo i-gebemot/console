@@ -7882,7 +7882,10 @@ Content-Type: application/json
 <anki-cards list='[
     "iq-sequence-1-02",
     "iq-sequence-2-04",
-    "iq-sequence-5-20"
+]'></anki-cards>
+
+<anki-cards scale=0.8 list='[
+    "iq-sequence-5-20",
 ]'></anki-cards>
 
 #!markdown
