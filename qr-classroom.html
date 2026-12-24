@@ -135,7 +135,7 @@
 <body>
   <main aria-label="QR code URL generator">
     <section class="url-field">
-      <input id="classroom" value="6-12" spellcheck="false">
+      <input id="classroom" value="" spellcheck="false">
     </section>
 
     <pre id="encoded-url"></pre>
@@ -151,6 +151,9 @@
     const fields = {
       classroom: document.getElementById("classroom"),
     };
+
+    let args = new URLSearchParams(location.search);
+    fields.classroom.value = args.get("id") || "112233";
 
     const qrTarget = document.getElementById("qrcode");
     const encodedUrl = document.getElementById("encoded-url");
