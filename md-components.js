@@ -4410,7 +4410,7 @@ This typically indicates that your device does not have a healthy Internet conne
         (_b(a) + _b(b)) \\ % \\ C = 0\r
     </span>\r
     <span class="gbmot" id="config">\r
-        {game:"equ-abc", rounds:8}\r
+        {game:"equ-abc", rounds:4}\r
     </span>\r
     <script>ankiCard = {userKey: 'ab.cd.ef.gh'}<\/script>\r
     <script src='/bin/vav/gbmot-bootstrap.js'><\/script>\r
@@ -4432,7 +4432,7 @@ This typically indicates that your device does not have a healthy Internet conne
         (a xx b)/(c xx d) = \\ E\r
     </span>\r
     <span class="gbmot" id="config">\r
-        {game:"equ-abc", rounds:8}\r
+        {game:"equ-abc", rounds:4}\r
     </span>\r
     <script>ankiCard = {userKey: 'ab.cd.ef.gh'}<\/script>\r
     <script src='/bin/vav/gbmot-bootstrap.js'><\/script>\r
@@ -4928,7 +4928,7 @@ This typically indicates that your device does not have a healthy Internet conne
         A/B=C/D\r
     </span>\r
     <span class="gbmot" id="config">\r
-        {game:"equ-abc",rounds:8}\r
+        {game:"equ-abc",rounds:4}\r
     </span>\r
     <script>ankiCard = {userKey: 'ab.cd.ef.gh'}<\/script>\r
     <script src='/bin/vav/gbmot-bootstrap.js'><\/script>\r
@@ -6359,7 +6359,7 @@ This typically indicates that your device does not have a healthy Internet conne
         A*B%=c\r
     </span>\r
     <span class="gbmot" id="config">\r
-        {game:"equ-abc",rounds:5}\r
+        {game:"equ-abc",rounds:4}\r
     </span>\r
     <script>ankiCard = {userKey: 'ab.cd.ef.gh'}<\/script>\r
     <script src='/bin/vav/gbmot-bootstrap.js'><\/script>\r
@@ -6379,7 +6379,7 @@ This typically indicates that your device does not have a healthy Internet conne
         A+B%=c\r
     </span>\r
     <span class="gbmot" id="config">\r
-        {game:"equ-abc",rounds:5}\r
+        {game:"equ-abc",rounds:4}\r
     </span>\r
     <script>ankiCard = {userKey: 'ab.cd.ef.gh'}<\/script>\r
     <script src='/bin/vav/gbmot-bootstrap.js'><\/script>\r
@@ -6420,7 +6420,7 @@ This typically indicates that your device does not have a healthy Internet conne
         _g(a)\\ fr "of"\\ _r(c)\\ fr "in"\\ _b(%)\\ B\r
     </span>\r
     <span class="gbmot" id="config">\r
-        {game:"equ-abc",rounds:5}\r
+        {game:"equ-abc",rounds:4}\r
     </span>\r
     <script>ankiCard = {userKey: 'ab.cd.ef.gh'}<\/script>\r
     <script src='/bin/vav/gbmot-bootstrap.js'><\/script>\r
@@ -6441,7 +6441,7 @@ This typically indicates that your device does not have a healthy Internet conne
         _g(A) if _b(b%)\\ \\ is\\ \\ _r(c)\r
     </span>\r
     <span class="gbmot" id="config">\r
-        {game:"equ-abc",rounds:5}\r
+        {game:"equ-abc",rounds:4}\r
     </span>\r
     <script>ankiCard = {userKey: 'ab.cd.ef.gh'}<\/script>\r
     <script src='/bin/vav/gbmot-bootstrap.js'><\/script>\r
@@ -14134,7 +14134,7 @@ c : b : a. כמה כסף הרוויח כל אחד מהחברים?\r
     </span>  \r
     <span class="gbmot" id="options">\r
         text-seq	text-diff	count	rounds	timer\r
-        text-sm	text-xs	6	4	60\r
+        text-sm	text-xs	6	3	60\r
     </span>\r
     <span class="gbmot" id="config"></span>\r
     <span class="gbmot" id="reserved"></span>\r
@@ -14182,7 +14182,7 @@ c : b : a. כמה כסף הרוויח כל אחד מהחברים?\r
     </span>  \r
     <span class="gbmot" id="options">\r
         count	rounds	timer\r
-        7	4	90\r
+        7	3	90\r
     </span>\r
     <span class="gbmot" id="config"></span>\r
     <span class="gbmot" id="reserved"></span>\r
@@ -14438,7 +14438,7 @@ c : b : a. כמה כסף הרוויח כל אחד מהחברים?\r
     </span>  \r
     <span class="gbmot" id="options">\r
         formulas	rounds	timer	how	text-seq\r
-        2	4	120	squares	text-sm\r
+        2	3	120	squares	text-sm\r
     </span>\r
     <span class="gbmot" id="config"></span>\r
     <span class="gbmot" id="reserved"></span>\r
@@ -14483,7 +14483,7 @@ c : b : a. כמה כסף הרוויח כל אחד מהחברים?\r
     </span>  \r
     <span class="gbmot" id="options">\r
         formulas	rounds	timer	how	text-seq\r
-        3	4	120	squares	text-sm\r
+        3	3	120	squares	text-sm\r
     </span>\r
     <span class="gbmot" id="config"></span>\r
     <span class="gbmot" id="reserved"></span>\r
@@ -14528,7 +14528,7 @@ c : b : a. כמה כסף הרוויח כל אחד מהחברים?\r
     </span>  \r
     <span class="gbmot" id="options">\r
         formulas	rounds	timer	how	text-seq\r
-        4	4	120	squares	text-sm\r
+        4	3	120	squares	text-sm\r
     </span>\r
     <span class="gbmot" id="config"></span>\r
     <span class="gbmot" id="reserved"></span>\r
@@ -14618,7 +14618,7 @@ c : b : a. כמה כסף הרוויח כל אחד מהחברים?\r
     </span>  \r
     <span class="gbmot" id="options">\r
         formulas	rounds	timer	how	text-seq\r
-        6	4	120	squares	text-sm\r
+        6	3	120	squares	text-sm\r
     </span>\r
     <span class="gbmot" id="config"></span>\r
     <span class="gbmot" id="reserved"></span>\r
@@ -14852,7 +14852,7 @@ c : b : a. כמה כסף הרוויח כל אחד מהחברים?\r
     </span>  \r
     <span class="gbmot" id="options">\r
         formulas	rounds	timer	auto-next\r
-        4..6	4	75	1000\r
+        4..6	2	75	1000\r
     </span>\r
     <span class="gbmot" id="config"></span>\r
     <span class="gbmot" id="reserved"></span>\r
@@ -15041,7 +15041,7 @@ c : b : a. כמה כסף הרוויח כל אחד מהחברים?\r
     </span>  \r
     <span class="gbmot" id="options">\r
         formulas	rounds	timer	auto-next\r
-        7..9	4	75	1000\r
+        7..9	2	75	1000\r
     </span>\r
     <span class="gbmot" id="config"></span>\r
     <span class="gbmot" id="reserved"></span>\r
@@ -15230,7 +15230,7 @@ c : b : a. כמה כסף הרוויח כל אחד מהחברים?\r
     </span>  \r
     <span class="gbmot" id="options">\r
         formulas	rounds	timer	auto-next\r
-        10..11	4	75	1000\r
+        10..11	2	75	1000\r
     </span>\r
     <span class="gbmot" id="config"></span>\r
     <span class="gbmot" id="reserved"></span>\r
@@ -15419,7 +15419,7 @@ c : b : a. כמה כסף הרוויח כל אחד מהחברים?\r
     </span>  \r
     <span class="gbmot" id="options">\r
         formulas	rounds	timer	auto-next\r
-        12..13	3	75	1000\r
+        12..13	2	75	1000\r
     </span>\r
     <span class="gbmot" id="config"></span>\r
     <span class="gbmot" id="reserved"></span>\r
@@ -15608,7 +15608,7 @@ c : b : a. כמה כסף הרוויח כל אחד מהחברים?\r
     </span>  \r
     <span class="gbmot" id="options">\r
         formulas	rounds	timer	auto-next\r
-        14..15	4	75	1000\r
+        14..15	2	75	1000\r
     </span>\r
     <span class="gbmot" id="config"></span>\r
     <span class="gbmot" id="reserved"></span>\r
@@ -15797,7 +15797,7 @@ c : b : a. כמה כסף הרוויח כל אחד מהחברים?\r
     </span>  \r
     <span class="gbmot" id="options">\r
         formulas	rounds	timer	auto-next\r
-        1..15	8	120	1000\r
+        1..15	2	120	1000\r
     </span>\r
     <span class="gbmot" id="config"></span>\r
     <span class="gbmot" id="reserved"></span>\r
@@ -16073,7 +16073,7 @@ c : b : a. כמה כסף הרוויח כל אחד מהחברים?\r
     </span>  \r
     <span class="gbmot" id="options">\r
         text-seq	text-diff	count	rounds	timer\r
-        text-lg	text-xs	1	4	60\r
+        text-lg	text-xs	1	2	60\r
     </span>\r
     <span class="gbmot" id="config"></span>\r
     <span class="gbmot" id="reserved"></span>\r
@@ -16114,7 +16114,7 @@ c : b : a. כמה כסף הרוויח כל אחד מהחברים?\r
     </span>  \r
     <span class="gbmot" id="options">\r
         text-seq	text-diff	count	rounds	timer\r
-        text-lg	text-xs	1	4	60\r
+        text-lg	text-xs	1	2	60\r
     </span>\r
     <span class="gbmot" id="config"></span>\r
     <span class="gbmot" id="reserved"></span>\r
@@ -16149,7 +16149,7 @@ c : b : a. כמה כסף הרוויח כל אחד מהחברים?\r
     </span>  \r
     <span class="gbmot" id="options">\r
         text-seq	text-diff	count	rounds	timer\r
-        text-lg	text-xs	1	3	60\r
+        text-lg	text-xs	1	2	60\r
     </span>\r
     <span class="gbmot" id="config"></span>\r
     <span class="gbmot" id="reserved"></span>\r
@@ -16183,7 +16183,7 @@ c : b : a. כמה כסף הרוויח כל אחד מהחברים?\r
     </span>  \r
     <span class="gbmot" id="options">\r
         text-seq	text-diff	count	rounds	timer\r
-        text-lg	text-xs	1	3	60\r
+        text-lg	text-xs	1	2	60\r
     </span>\r
     <span class="gbmot" id="config"></span>\r
     <span class="gbmot" id="reserved"></span>\r
@@ -16249,7 +16249,7 @@ c : b : a. כמה כסף הרוויח כל אחד מהחברים?\r
     </span>  \r
     <span class="gbmot" id="options">\r
         formulas	rounds	timer	how	text-seq\r
-        4..6	4	90	squares	text-sm\r
+        4..6	2	90	squares	text-sm\r
     </span>\r
     <span class="gbmot" id="config"></span>\r
     <span class="gbmot" id="reserved"></span>\r
@@ -16447,7 +16447,7 @@ c : b : a. כמה כסף הרוויח כל אחד מהחברים?\r
     </span>  \r
     <span class="gbmot" id="options">\r
         formulas	rounds	timer	how	text-seq\r
-        15..17	4	120	squares	text-sm\r
+        15..17	2	120	squares	text-sm\r
     </span>\r
     <span class="gbmot" id="config"></span>\r
     <span class="gbmot" id="reserved"></span>\r
@@ -16513,7 +16513,7 @@ c : b : a. כמה כסף הרוויח כל אחד מהחברים?\r
     </span>  \r
     <span class="gbmot" id="options">\r
         formulas	rounds	timer	how	text-seq\r
-        18..20	4	120	squares	text-sm\r
+        18..20	2	120	squares	text-sm\r
     </span>\r
     <span class="gbmot" id="config"></span>\r
     <span class="gbmot" id="reserved"></span>\r

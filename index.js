@@ -12196,18 +12196,17 @@ Content-Type: application/json
 
 #!markdown
 
-<run-the-header-msg>
-<p style="font-size:24px;"><b>הי, להתחלה הרץ תא קוד מעלי</b></p>
-</run-the-header-msg>
 <my-page take-at=17 path='gifted-vav/intensive/intensive-17.dib'></my-page>
 
 #!markdown
 
 ---
 
-#!markdown
+<p class="text-2xl font-bold m-4" dir="rtl">
+    מה הם כל הגורמים?
+</p>
 
-<va-numbers take=8 list="[
+<va-numbers width=150 height=160 take=8 list="[
     24,32,36,42,48,54,64,65,72,75,84,85,90,95,96,
     26,39,52,78,91,
     28,56,98,
@@ -12217,28 +12216,18 @@ Content-Type: application/json
     52,78,
     58,87
 ]"></va-numbers>
-
-#!markdown
-
 ---
 
-#!markdown
-
-<anki-cards take=2 click-to-start width=420 height=700 scale=0.85 list="[
+<anki-cards take=2 click-to-start width=360 scale=0.85 list="[
     'wordle-english-case-insensitive',
     'wordle-symbols',
     'wordle-symbols-1-2',
     'wordle-symbols-2-2',
     'wordle-symbols-2-3',
 ]"></anki-cards>
-
-#!markdown
-
 ---
 
-#!markdown
-
-<anki-cards take=2 click-to-start width=400 height=600 scale=0.8 list='[
+<anki-cards take=2 click-to-start width=360 scale=0.8 list='[
     "fr-proportions-02",
     "fr-reduction-01",
     "dividers-01",
@@ -12246,8 +12235,7 @@ Content-Type: application/json
     "dividers-l3-01",
     "dividers-l3-01",
 ]'></anki-cards>
-
-#!markdown
+---
 
 <anki-cards take=2 click-to-start list='[
     "percents-l3-01",
@@ -12258,10 +12246,9 @@ Content-Type: application/json
     "percents-l3-06",
     "percents-l3-05",
 ]'></anki-cards>
+---
 
-#!markdown
-
-<anki-cards take=6 click-to-start scale=0.75 width=500 height=650 list='[
+<anki-cards take=6 click-to-start scale=0.75 width=360 height=650 list='[
     "iq-sequence-1-10",
     "iq-sequence-2-02",
     "iq-sequence-2-03",
@@ -12274,10 +12261,9 @@ Content-Type: application/json
     "iq-sim-2-p4-13",
     "iq-sim-2-p4-13-02",
 ]'></anki-cards>
+---
 
-#!markdown
-
-<anki-cards take=2 click-to-start width=500 height=700 scale=0.70 list='[
+<anki-cards take=2 click-to-start width=360 height=650 scale=0.70 list='[
     "me-magic-box-01",
     "me-magic-box-01-02",
     "me-magic-box-01-03",
@@ -12285,16 +12271,14 @@ Content-Type: application/json
     "me-magic-box-01-05",
     "me-magic-box-01-06",
 ]'></anki-cards>
+---
 
-#!markdown
-
-<anki-cards click-to-start width=500 height=700 scale=0.70 list='[
+<anki-cards click-to-start width=360 height=650 scale=0.70 list='[
     "me-magic-box-01-all",
 ]'></anki-cards>
+---
 
-#!markdown
-
-<anki-cards take=1 click-to-start scale=0.75 width=500 height=650 list='[
+<anki-cards take=1 click-to-start scale=0.75 width=360 height=650 list='[
     "me-math-op-01-02",
     "me-math-op-01-03",
     "me-math-op-01-04",
@@ -12302,8 +12286,7 @@ Content-Type: application/json
     "me-math-op-01-06",
     "me-math-op-01-07",
 ]'></anki-cards>
-
-#!markdown
+---
 
 <anki-cards take=2 click-to-start list='[
     "me-table-seq-md-h-01",
@@ -12311,10 +12294,9 @@ Content-Type: application/json
     "me-table-seq-pm-h-01",
     "me-table-seq-pm-v-01",
 ]'></anki-cards>
+---
 
-#!markdown
-
-<anki-cards take=4 click-to-start scale=0.75 width=500 height=650 list='[
+<anki-cards take=4 click-to-start scale=0.75 width=360 height=650 list='[
     "me-tree-seq-01",
     "me-tree-seq-01-02",
     "me-tree-seq-01-03",
@@ -12323,14 +12305,9 @@ Content-Type: application/json
     "me-tree-seq-01-06",
     "me-tree-seq-01-07",
 ]'></anki-cards>
-
-#!markdown
-
 ---
 
-#!markdown
-
-<anki-cards take=3 scale=0.9 width=400 height=600 list='[
+<anki-cards take=2 scale=0.9 width=360 list='[
     "iq-math-ahuzim_1-02",
     "iq-math-ahuzim_1-03",
     "iq-math-ahuzim_1-08",
@@ -12350,10 +12327,9 @@ Content-Type: application/json
     "iq-math-ahuzim_4-05",
     "iq-math-ahuzim_4-07",
 ]'></anki-cards>
+---
 
-#!markdown
-
-<anki-cards take=2 scale=0.9 width=400 height=600 list='[
+<anki-cards take=2 scale=0.9 width=360 list='[
     "iq-baayot_shonot_1-11",
     "iq-baayot_shonot_1-12",
     "iq-baayot_shonot_1-14",
@@ -12368,10 +12344,9 @@ Content-Type: application/json
     "iq-baayot_shonot_1-08",
     "iq-baayot_shonot_1-16",
 ]'></anki-cards>
+---
 
-#!markdown
-
-<anki-cards take=4 scale=0.9 width=400 height=600 list='[
+<anki-cards take=4 scale=0.9 width=360 list='[
     "iq-math-dereh-espek-yahas_1-03",
     "iq-math-dereh-espek-yahas_1-04",
     "iq-math-dereh-espek-yahas_1-06",
@@ -12397,10 +12372,9 @@ Content-Type: application/json
     "iq-math-dereh-espek-yahas_4-06",
     "iq-math-dereh-espek-yahas_4-07",
 ]'></anki-cards>
+---
 
-#!markdown
-
-<anki-cards take=2 scale=0.9 width=400 height=600 list='[
+<anki-cards take=2 scale=0.9 width=360 list='[
     "iq-math-melulit_all_1-01",
     "iq-math-melulit_all_1-01-2",
     "iq-math-melulit_all_1-02",
@@ -12413,10 +12387,9 @@ Content-Type: application/json
     "iq-math-melulit_all_1-10",
     "iq-math-melulit_all_1-04-2",
 ]'></anki-cards>
+---
 
-#!markdown
-
-<anki-cards take=2 scale=0.9 width=400 height=600 list='[
+<anki-cards take=2 scale=0.9 width=360 list='[
     "iq-math-memutza_1-01",
     "iq-math-memutza_1-02",
     "iq-math-memutza_1-03",
@@ -12430,10 +12403,9 @@ Content-Type: application/json
     "iq-math-memutza_1-15",
     "iq-math-memutza_1-16",
 ]'></anki-cards>
+---
 
-#!markdown
-
-<anki-cards take=5 scale=0.9 width=400 height=600 list='[
+<anki-cards take=4 scale=0.9 width=360 list='[
     "iq-math-shvarim_1-02",
     "iq-math-shvarim_1-04",
     "iq-math-shvarim_1-05",
@@ -12460,10 +12432,9 @@ Content-Type: application/json
     "iq-math-shvarim_2-11",
     "iq-math-shvarim_3-17",
 ]'></anki-cards>
+---
 
-#!markdown
-
-<anki-cards take=2 scale=0.9 width=400 height=600 list='[
+<anki-cards take=2 scale=0.9 width=360 list='[
     "iq-simulation-3-07",
     "iq-simulation-3-08",
     "iq-simulation-3-09",
@@ -12472,6 +12443,7 @@ Content-Type: application/json
     "iq-simulation-3-01",
     "iq-simulation-3-07-2",
 ]'></anki-cards>
+---
 `,HW=`\uFEFF#!meta
 
 {"kernelInfo":{"defaultKernelName":"csharp","items":[{"name":"csharp"},{"name":"fsharp","languageName":"F#","aliases":["f#","fs"]},{"name":"html","languageName":"HTML"},{"name":"http","languageName":"HTTP"},{"name":"javascript","languageName":"JavaScript","aliases":["js"]},{"name":"mermaid","languageName":"Mermaid"},{"name":"pwsh","languageName":"PowerShell","aliases":["powershell"]},{"name":"value"}]}}
